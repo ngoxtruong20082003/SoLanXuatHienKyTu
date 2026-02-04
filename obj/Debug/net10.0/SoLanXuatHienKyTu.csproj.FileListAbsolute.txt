@@ -1,0 +1,14 @@
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\bin\Debug\net10.0\SoLanXuatHienKyTu.exe
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\bin\Debug\net10.0\SoLanXuatHienKyTu.deps.json
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\bin\Debug\net10.0\SoLanXuatHienKyTu.runtimeconfig.json
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\bin\Debug\net10.0\SoLanXuatHienKyTu.dll
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\bin\Debug\net10.0\SoLanXuatHienKyTu.pdb
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\SoLanXuatHienKyTu.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\SoLanXuatHienKyTu.AssemblyInfoInputs.cache
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\SoLanXuatHienKyTu.AssemblyInfo.cs
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\SoLanXuatHienKyTu.csproj.CoreCompileInputs.cache
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\SoLanXuatHienKyTu.dll
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\refint\SoLanXuatHienKyTu.dll
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\SoLanXuatHienKyTu.pdb
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\SoLanXuatHienKyTu.genruntimeconfig.cache
+D:\Tear-learning-game\CodeGym\Ham\SoLanXuatHienKyTu\obj\Debug\net10.0\ref\SoLanXuatHienKyTu.dll
